@@ -3,11 +3,11 @@ Command Prompt is a command line interpreter application available in most Windo
 # How do I access the Command Prompt? # 
 Click Start, All programs, Accessories.
 # What are some of the most commonly used commands? # 
-* ls= list all folder and files* 
-* cd= to get into a folder* 
-* cd..= to get out of a folder* 
-* md= to create a folder* 
-* ni= to create a file* 
+* ls= list all folder and files * 
+* cd= to get into a folder * 
+* cd..= to get out of a folder * 
+* md= to create a folder * 
+* ni= to create a file * 
 # What is Windows Power Shell? # 
 PowerShell is a cross-platform task automation solution made up of a command-line shell, a scripting language, and a configuration management framework. PowerShell runs on Windows, Linux, and macOS.
 # What is Windows Terminal? # 
