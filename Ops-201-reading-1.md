@@ -13,3 +13,6 @@ System restore is basically like a snapshot of everything your computer had befo
 1.  Click finished
 1.  When "Once started, System Restore cannot be interrupted. Do you want to continue?" appears click yes
 1.  Let windows restart and sign in again
+
+## Citation: ## 
+https://www.lifewire.com/how-to-use-system-restore-in-windows-2626131
