@@ -3,3 +3,6 @@ A help desk professional is the first line of support for a customer who is deal
 
 # Citation: # 
 https://www.pearsonitcertification.com/articles/article.aspx?p=2260779&seqNum=5
+
+# Things I want to know more about: #  
+What are the different tiers of professionals and what knowledge separates them?
