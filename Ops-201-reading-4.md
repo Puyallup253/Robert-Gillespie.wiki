@@ -7,3 +7,9 @@
 1. **Implement the plan**: Apply the plan you have put in place. It may cause for a 3rd party to help. 
 1. **Verify system functionality**: Make sure everything is working properly 
 1. **Document findings**: Document findings for all other clients or professional usage. 
+
+# Things I want to know more about: #
+ What third party agents would a professional use for help?
+
+# Citation: # 
+https://www.professormesser.com/free-a-plus-training/220-902/how-to-troubleshoot/
