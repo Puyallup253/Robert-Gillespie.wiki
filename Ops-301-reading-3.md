@@ -10,7 +10,9 @@ The prefix length or number of network bits in the address.
 # How many IP addresses are in the CIDR block 10.0.0.0/24?
 254
 # In your own words, describe network segmentation.
-Network segmentation is like dividing a big network into smaller parts to make it secure, efficient, and more organized. It helps different devices work together smoothly while keeping things separated when needed.
+Network segmentation is like dividing a big network into smaller parts to make it secure, efficient, and more organized. It helps different devices work together smoothly while keeping things separated when needed. Need policies for segmentation. 
+Logical segments: Subnets, VLAN, VPNs, NAT, ACL, Firewalls.
+Physical Segments: Ports and devices, air gap
 # Network segmentation isn’t important as long as the network is using a well-configured firewall. Do you agree? Why or why not?
 No, I don't agree because network segmentation combined with a firewall provides better-layered security, it reduces the attack surface, and mitigates internal threats. 
 # What is a screened subnet?
