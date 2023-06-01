@@ -1,5 +1,5 @@
 # What is CIDR notation? A CIDR block?
-CIDR(Classless Inter-Domain Routing) Notation is a standard method for identifying IP addresses and their associated network prefixes.
+CIDR(Classless Inter-Domain Routing) Notation is a standard method for identifying IP addresses and their associated network prefixes. How we define subnets for the purpose of routing traffic between them. 
 CIDR block is the range of IP addresses. 
 # How many octets are found in an IPv4 address?
 4 octets
