@@ -1,13 +1,13 @@
 # Which network mode in VirtualBox can be used to emulate unplugging the Ethernet cable from the network?
-Internal Network mode
+Not attached network mode.
 # Which network mode would be best if you wanted to run a server on a VM that could be fully accessible from your physical local area network?
-Bridge Adapter
+Bridge Adapter (layer 2 is bridged)
 # What are the three options of promiscuous mode and what does each do?
-* Deny: Ignores all network traffic on the virtual network that is not destined for the virtual network.
+* Deny: Ignores all network traffic on the virtual network that is not destined for the virtual network. 
 * Allow VMs: Receives and processes all network traffic on the virtual network, regardless of the destination MAC address.
 * Allow all: Includes not only the VM's on the same host but also allows the network interface to process and capture all network traffic on the physical network to which the host machine is connected. 
 # What is Port Forwarding?
-To redirect network traffic from one IP address and port combination to another. 
+To redirect network traffic from one IP address and port combination to another. Allow external access to internal resources.
 # Connection topology:
 * Ring connection- devices connected via ethernet in a circular ring-like circle.
 * Bus connection- All devices are connected to one cable and data received by one device is received by all others on that network
