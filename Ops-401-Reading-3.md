@@ -19,5 +19,12 @@
 > Implementing controls
 > Monitoring and reviewing controls
 * Risk Monitoring/Review
-> 
+>Ongoing monitoring
+>Periodic reviews 
+>Continuous improvement
+
+# Citation 
+* https://resources.infosecinstitute.com/certification/security-risk-management/
+* https://www.cybersecurityeducation.org/careers/security-auditor/
+* https://www.youtube.com/watch?v=1PVC-fwnxp4&ab_channel=UniversityofDayton 
 
