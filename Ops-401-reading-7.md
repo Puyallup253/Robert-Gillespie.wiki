@@ -1,4 +1,5 @@
-# 
+# From your day-to-day computer use, provide examples of when data is at rest and when it is in transit.
+ 
 ## Data at rest:
 
 * Files stored on your computer's hard drive.
